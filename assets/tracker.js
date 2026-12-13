@@ -153,7 +153,9 @@
         const value = document.createElement('dd');
         const en=window.fitnessI18n?.language==='en';
         const skipText={strength:en?'Strength Training':'力量训练',cardio:en?'Cardio':'有氧',skipped:en?'Skipped':'跳过'};
-        value.textContent = name==='exerciseSkips' && ['kind','status'].includes(key) ? skipText[row[key]] || row[key] : ['fatFreeMass','fatMass','ffmi'].includes(key) ? Number(row[key]).toFixed(2) : row[key];
+        if (name === 'cheatMeals' && en) value.textContent = row[key + 'En'] ?? row[key];
+        else if (name === 'exerciseSkips' && ['kind','status'].includes(key)) value.textContent = skipText[row[key]] || row[key];
+        else value.textContent = ['fatFreeMass','fatMass','ffmi'].includes(key) ? Number(row[key]).toFixed(2) : row[key];
         fields.append(term, value);
       }
       card.append(fields); return card;

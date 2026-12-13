@@ -68,5 +68,16 @@ test('actual may become surplus; missing walking or weight never yields fabricat
 test('published exceptional meal has defensible, explicit estimates and no private measurements',()=>{
  const records=require('../_data/tracking_records.json');
  assert.deepEqual(records.body,[]);assert.deepEqual(records.steps,[]);assert.deepEqual(records.currentBody,{});
- for(const r of records.cheatMeals){assert.equal(r.mode,'extra');assert.equal(r.nutritionEstimated,true);assert.ok(r.sourceUrl.startsWith('https://'));for(const key of ['protein','carbs','fat','saturatedFat','sodium'])assert.ok(Number.isFinite(r.nutrition[key]));}
+ for(const r of records.cheatMeals){
+  assert.ok(['extra','replacement'].includes(r.mode));
+  assert.equal(r.nutritionEstimated,true);
+  assert.ok(r.sourceUrl.startsWith('https://'));
+  assert.ok(Number.isFinite(r.kcal) && r.kcal>0);
+  const keys=['protein','carbs','fat','saturatedFat','sodium'];
+  for(const key of keys)assert.ok(Number.isFinite(r.nutrition[key]));
+  if(r.mode==='replacement'){
+   for(const key of ['energy',...keys])assert.ok(Number.isFinite(r.replacedNutrition?.[key]),key);
+   assert.ok(r.replacedNutrition.energy>0);
+  }
+ }
 });

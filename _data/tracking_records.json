@@ -33,6 +33,54 @@
           "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Leg_ASC.zip"
         }
       }
+    },
+    {
+      "id": "cheat-2026-12-13-fried-pork-rice",
+      "date": "2026-12-13",
+      "meal": "裹粉炸猪肉配白米饭",
+      "mealEn": "Breaded fried pork with white rice",
+      "portion": "1盒",
+      "portionEn": "1 takeout box",
+      "kcal": 1150,
+      "note": "替换午餐三明治（776 kcal）。整盒按照片估算约950–1,400 kcal，按1,150 kcal计，较计划多374 kcal。",
+      "noteEn": "Replaced the lunch sandwich (776 kcal). Whole box estimated at 950–1,400 kcal from the photo. Logged at 1,150 kcal, 374 kcal above plan.",
+      "mode": "replacement",
+      "replacedMeal": "plan-2/bread",
+      "replacedNutrition": {
+        "energy": 776.0,
+        "protein": 47.0,
+        "fat": 35.7,
+        "saturatedFat": 5.8,
+        "carbs": 69.3,
+        "fibre": 9.2,
+        "sugar": 6.0,
+        "cholesterol": 432.0,
+        "sodium": 1161.0,
+        "calcium": 213.0,
+        "iron": 7.0,
+        "potassium": 789.0,
+        "ala": 1.9604,
+        "vitaminD": 6.235,
+        "epaDha": 0.3453
+      },
+      "nutritionEstimated": true,
+      "nutrition": {
+        "protein": 55,
+        "carbs": 121,
+        "fat": 47,
+        "saturatedFat": 13,
+        "fibre": 4,
+        "sugar": 4,
+        "cholesterol": 175,
+        "sodium": 1600,
+        "calcium": 100,
+        "iron": 4,
+        "potassium": 900
+      },
+      "estimateSource": "Photo-based whole-box estimate. Pork confirmed. Assume 300 g cooked white rice (109 kcal per 83 g), 220 g edible fried breaded pork (317 kcal per 100 g), plus about 60 kcal for aromatics, seasoning and finishing oil. Portion and oil absorption unmeasured.",
+      "sourceUrl": "https://foods.fatsecret.com/calories-nutrition/generic/pork-chop-breaded-or-floured-fried?portionamount=100.000&portionid=50127",
+      "riceSourceUrl": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/nutrient-value-some-common-foods-2008.html",
+      "nutritionEstimateNote": "Rounded cooked rice and breaded pork proxies plus onion, pepper and about 5 g finishing oil. Sodium estimated from roughly 600 mg per 100 g seasoned pork plus seasoning. Fat profile and minerals are rough estimates. No change assumed to the planned drink. Unquantified nutrients omitted."
     }
   ],
   "currentBody": {},
