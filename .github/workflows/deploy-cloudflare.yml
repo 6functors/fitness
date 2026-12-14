@@ -14,7 +14,11 @@ concurrency:
 
 jobs:
   deploy:
-    if: github.repository == 'yunhaixiang/fitness' && github.ref == 'refs/heads/main'
+    # Stable across renames. Exclude forks, transfers and non-main refs.
+    if: >-
+      github.repository_id == '1432778799' &&
+      github.repository_owner_id == '10103526' &&
+      github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
