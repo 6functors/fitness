@@ -14,7 +14,7 @@ meal_activities_script: /assets/meal-plans/plan-2/meal-activities.js
 <p>周日午餐前做饭，准备上1–上7；周三晚餐前做饭，准备下1–下7；周六下午购物。</p>
 <p>周日—周二早餐：{{ site.data.meal_plan_content['plan-2'].nutrition.meals.fruit_breakfast.foodZh }}。</p>
 <p>周三—周六早餐：{{ site.data.meal_plan_content['plan-2'].nutrition.meals.kiwi_breakfast.foodZh }}。</p>
-<p data-en="Sunday Lunch and Dinner: One 503 mL Bottle of Sparkling Ice Each. Other 12 Meals: One 355 mL Can Each of Fresca and Bubly. Every Day at 22:00: One 503 mL Bottle of Sparkling Ice with Fruit. Weekly Sparkling Ice: Orange Mango, Black Raspberry and Kiwi Strawberry, Three Bottles Each.">周日午、晚餐：各1瓶Sparkling Ice（503 mL）。其余12餐：Fresca和Bubly各1罐（各355 mL）。每天22:00水果加餐：Sparkling Ice 1瓶（503 mL）。每周橙芒果、黑覆盆子、草莓猕猴桃各3瓶。</p>
+<p data-en="Sunday lunch and dinner each include one 503 mL bottle of Sparkling Ice. The other 12 meals each include one 355 mL can of Fresca and one of Bubly.">周日午、晚餐各喝1瓶 Sparkling Ice（503 mL）。其余12餐各喝1罐 Fresca 和1罐 Bubly（每罐355 mL）。</p>
 <p>周日—周二22:00加餐：{{ site.data.meal_plan_content['plan-2'].nutrition.meals.fruit_snack.foodZh }}。</p>
 <p>周三—周六22:00加餐：{{ site.data.meal_plan_content['plan-2'].nutrition.meals.kiwi_snack.foodZh }}。</p>
 </noscript>

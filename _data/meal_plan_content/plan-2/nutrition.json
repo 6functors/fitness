@@ -175,15 +175,10 @@
           "emoji": "🍓",
           "zh": "Metro混合水果盘约 467 g",
           "en": "Metro mixed fruit about 467 g"
-        },
-        {
-          "emoji": "🥤",
-          "zh": "Sparkling Ice 1瓶（503 mL；三种口味轮换）",
-          "en": "1 bottle of Sparkling Ice (503 mL; rotate three flavours)"
         }
       ],
-      "foodZh": "Metro混合水果盘约 467 g，Sparkling Ice 1瓶（503 mL；三种口味轮换）",
-      "foodEn": "Metro mixed fruit about 467 g, 1 bottle of Sparkling Ice (503 mL; rotate three flavours)",
+      "foodZh": "Metro混合水果盘约 467 g",
+      "foodEn": "Metro mixed fruit about 467 g",
       "kcal": "196",
       "protein": "2.6",
       "carbs": "47.2",
@@ -191,11 +186,11 @@
       "saturatedFat": "0.2",
       "fibre": "4.7",
       "sugar": "38.8",
-      "sodium": "33",
+      "sodium": "23",
       "cholesterol": "0",
       "calcium": "48",
       "iron": "1.2",
-      "potassium": "871",
+      "potassium": "811",
       "ala": "0.1605",
       "vitaminD": "0.0000",
       "epaDha": "0.0000"
@@ -209,15 +204,10 @@
           "emoji": "🥝",
           "zh": "猕猴桃2个",
           "en": "2 kiwis"
-        },
-        {
-          "emoji": "🥤",
-          "zh": "Sparkling Ice 1瓶（503 mL；三种口味轮换）",
-          "en": "1 bottle of Sparkling Ice (503 mL; rotate three flavours)"
         }
       ],
-      "foodZh": "猕猴桃2个，Sparkling Ice 1瓶（503 mL；三种口味轮换）",
-      "foodEn": "2 kiwis, 1 bottle of Sparkling Ice (503 mL; rotate three flavours)",
+      "foodZh": "猕猴桃2个",
+      "foodEn": "2 kiwis",
       "kcal": "103",
       "protein": "1.7",
       "carbs": "25.8",
@@ -225,11 +215,11 @@
       "saturatedFat": "0.1",
       "fibre": "2.3",
       "sugar": "20.1",
-      "sodium": "15",
+      "sodium": "5",
       "cholesterol": "0",
       "calcium": "28",
       "iron": "0.3",
-      "potassium": "574",
+      "potassium": "514",
       "ala": "0.0702",
       "vitaminD": "0.0000",
       "epaDha": "0.0000"

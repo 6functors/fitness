@@ -60,23 +60,11 @@ visual: true
 <td style="text-align: right;">1箱 / 周</td>
 <td style="text-align: right;"><a href="https://www.walmart.ca/en/ip/Fresca-Citrus-Soda-Pop-Fridge-Pack-Cans-355-mL-12-pack/10277189">$6.94</a></td>
 </tr>
-<tr data-price-id="8" data-weekly-cost="3.81" data-purchase-group="weekly" data-taxable="true">
-<td data-en="Sparkling Ice Orange Mango">Sparkling Ice 橙芒果气泡水</td>
-<td><a href="https://www.walmart.ca/en/ip/Sparkling-Ice-Orange-Mango-503ml/6000190578527">Sparkling Ice Orange Mango</a><br><span data-en="503 mL / Bottle">503 mL / 瓶</span></td>
-<td style="text-align: right;" data-en="3 Bottles / Week">3瓶 / 周</td>
-<td style="text-align: right;"><a href="https://www.walmart.ca/en/ip/Sparkling-Ice-Orange-Mango-503ml/6000190578527">$1.27</a></td>
-</tr>
-<tr data-price-id="ice-1" data-weekly-cost="3.81" data-purchase-group="weekly" data-taxable="true">
-<td data-en="Sparkling Ice Black Raspberry">Sparkling Ice 黑覆盆子气泡水</td>
-<td><a href="https://www.walmart.ca/en/ip/Sparkling-Ice-Black-Raspberry-Sparkling-Water/6000190578533">Sparkling Ice Black Raspberry</a><br><span data-en="503 mL / Bottle">503 mL / 瓶</span></td>
-<td style="text-align: right;" data-en="3 Bottles / Week">3瓶 / 周</td>
-<td style="text-align: right;"><a href="https://www.walmart.ca/en/ip/Sparkling-Ice-Black-Raspberry-Sparkling-Water/6000190578533">$1.27</a></td>
-</tr>
-<tr data-price-id="ice-2" data-weekly-cost="3.81" data-purchase-group="weekly" data-taxable="true">
-<td data-en="Sparkling Ice Kiwi Strawberry">Sparkling Ice 草莓猕猴桃气泡水</td>
-<td><a href="https://www.walmart.ca/en/ip/Sparkling-Ice-Kiwi-Strawberry-503ml/6000190578536">Sparkling Ice Kiwi Strawberry</a><br><span data-en="503 mL / Bottle">503 mL / 瓶</span></td>
-<td style="text-align: right;" data-en="3 Bottles / Week">3瓶 / 周</td>
-<td style="text-align: right;"><a href="https://www.walmart.ca/en/ip/Sparkling-Ice-Kiwi-Strawberry-503ml/6000190578536">$1.27</a></td>
+<tr data-price-id="8" data-weekly-cost="2.54" data-purchase-group="weekly" data-taxable="true">
+<td data-en="Sparkling Ice">Sparkling Ice 气泡水</td>
+<td><a href="https://www.walmart.ca/en/ip/Sparkling-Ice-Orange-Mango-503ml/6000190578527" data-en="Orange Mango">橙芒果</a> · <a href="https://www.walmart.ca/en/ip/Sparkling-Ice-Black-Raspberry-Sparkling-Water/6000190578533" data-en="Black Raspberry">黑覆盆子</a> · <a href="https://www.walmart.ca/en/ip/Sparkling-Ice-Kiwi-Strawberry-503ml/6000190578536" data-en="Kiwi Strawberry">草莓猕猴桃</a><br><span data-en="503 mL / Bottle">503 mL / 瓶</span></td>
+<td style="text-align: right;" data-en="2 Bottles / Week · Rotate Flavours">每周2瓶 · 三种口味轮换</td>
+<td style="text-align: right;">$1.27</td>
 </tr>
 <tr data-price-id="bubly" data-weekly-cost="6.98" data-purchase-group="weekly" data-taxable="true">
 <td data-en="Bubly Cherry Sparkling Water">Bubly 樱桃味气泡水</td>
@@ -209,7 +197,7 @@ visual: true
 <td>每周合计</td>
 <td>—</td>
 <td style="text-align: right;">—</td>
-<td style="text-align: right;">$177.17</td>
+<td style="text-align: right;">$168.28</td>
 </tr>
 </tbody>
 </table>

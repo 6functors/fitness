@@ -11,7 +11,7 @@
     "rice",
     "potato"
   ],
-  "aggregation": "Daily nutrients are aggregated from meals and snacks. Snack nutrition includes seven Sparkling Ice bottles weekly. weeklyDrinkNutrition adds only lunch/dinner drinks: twelve Fresca cans (35 mg sodium each), two Sparkling Ice bottles (10 mg sodium and 60 mg potassium each), and twelve Bubly cans (zero labelled energy/minerals). Do not add snack drinks twice. Other historical micronutrient estimates retained.",
+  "aggregation": "Fruit snacks contain fruit only. weeklyDrinkNutrition counts two Sunday Sparkling Ice bottles (10 mg sodium and 60 mg potassium each), twelve Fresca cans (35 mg sodium each) and twelve Bubly cans (zero labelled energy/minerals).",
   "corrections": [
     "2026-11-10: User confirmed the original pasta protein is coho salmon, not haddock. Restore four 160 g salmon portions per week and their original seasonings by reversing the isolated substitution in commit 79283e9. Preserve subsequent unrelated meal edits. Weekly salmon: eight portions, four 320 g packs. Eggs: twelve consumed; two 18-count cartons per three weeks.",
     "2026-11-19: Remove mushrooms from all Plan 2 meals and their dedicated cooking task/oil. Pasta vegetables consist only of tomato in the existing 150 mL Catelli sauce per meal; no fresh tomato added. Spinach remains two 284 g bags weekly, one bag per batch, 142 g per potato meal. From each pasta/potato estimate subtract 56.75 g raw cremini mushrooms and 1/16 tsp olive oil using current nutrition_basis/micronutrient_basis composition; seasonings were not separately quantified. Reaggregate displayed daily nutrients and energy. Historical D/B12/iodine totals adjusted by the removed trace contributions; remaining historical uncertainty retained.",
@@ -56,7 +56,8 @@
     "2026-12-06: Move the current-plan fruit and Sparkling Ice snack from20:00 to22:00 at user request; quantities unchanged.",
     "2026-12-11: Current Plan2 late-week fruit restored to eight kiwis weekly, two each Wednesday–Saturday at22:00. Remove mandarins and grapes from current recipes/shopping. Restore907 g SunGold box at prior user-confirmed CAD10.87. Use existing81.63 g edible/kiwi SunGold proxy, retain snack drink minerals and all other drinks. Align identical late-week breakfast with early-week breakfast estimates, removing historical negative sugar residual. Reaggregate macros/minerals, energy, ALA and shopping totals. Plan1 retained.",
     "2026-12-19: Switch all pasta and potato salmon to Walmart Atlantic, keeping one fillet per meal. Apply the raw-fish delta to the historical rounded meal estimates. Rebuild vitamin D, EPA+DHA and ALA from ingredients.",
-    "2026-12-19: Buy Selection Frozen Broccoli Florets at Metro. Same 500 g bag every two weeks, 125 g per batch for spaghetti meals 2 and 5. Retain the previous plain frozen broccoli nutrient proxy until a full Selection label with serving size is available."
+    "2026-12-19: Buy Selection Frozen Broccoli Florets at Metro. Same 500 g bag every two weeks, 125 g per batch for spaghetti meals 2 and 5. Retain the previous plain frozen broccoli nutrient proxy until a full Selection label with serving size is available.",
+    "2026-12-19: Remove Sparkling Ice from all seven 22:00 snacks. Keep fruit portions and the two Sunday 503 mL bottles. Rotate the three flavours across weeks. Subtract 10 mg sodium and 60 mg potassium from each snack, with no calorie change."
   ],
   "removedMushroomPerMeal": {
     "kcal": 14.985,
@@ -931,18 +932,18 @@
     "snackTime": "22:00",
     "days": "every day",
     "quantitiesUnchanged": true,
-    "nutritionAllocation": "Fruit estimated separately from breakfast; late-week snack is two kiwis plus one Sparkling Ice. Both identical breakfasts use the same existing early-week breakfast estimate; historical residual discrepancy corrected on 2026-12-11."
+    "nutritionAllocation": "Fruit estimated separately from breakfast; late-week snack is two kiwis. Both identical breakfasts use the same existing early-week breakfast estimate; historical residual discrepancy corrected on 2026-12-11."
   },
   "beverageShopping": {
     "checked_on": "2026-12-06",
-    "sparklingIceBottles": 9,
+    "sparklingIceBottles": 2,
     "bublyCans": 12,
     "frescaCans": 12,
-    "sparklingIceFlavours": {
-      "Orange Mango": 3,
-      "Black Raspberry": 3,
-      "Kiwi Strawberry": 3
-    },
+    "sparklingIceFlavours": [
+      "Orange Mango",
+      "Black Raspberry",
+      "Kiwi Strawberry"
+    ],
     "sparklingIceUnitPriceCad": 1.27,
     "bublyCasePriceCad": 6.98
   },
