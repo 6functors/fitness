@@ -54,6 +54,10 @@ test('restored shopping subtotal matches its own groceries, and current menu is 
  assert.ok(Math.abs(sum-total)<.01);
  assert.doesNotMatch(text,/水饺|扁米粉/);
  assert.match(text,/4盒（8块）\/ 周/);
+ const {broccoliBasis:bag,broccoliAllocation:usage}=require('../_data/meal_plan_content/plan-2/provenance.json');
+ assert.ok(text.includes(bag.product) && bag.product.startsWith('https://www.metro.ca/'));
+ assert.equal(bag.bagGrams*bag.bagsPerFortnight,usage.gramsPerWeek*2);
+ assert.deepEqual(usage.halfWeekMealNumbers,[2,5]);
  assert.match(text,/12个 \/ 盒/);
  assert.match(text, /data-price-id="5" data-weekly-cost="3.93" data-purchase-group="weekly"/);
  const eggRow = text.match(/<tr[^>]*data-price-id="5"[\s\S]*?<\/tr>/)[0];
@@ -74,16 +78,24 @@ test('Plan 2 uses eight salmon portions, four tempura haddock fillets, and twelv
  const cooking=read('plans/plan-2/cooking.md');
  for(const text of [schedule,shopping,cooking,read('_includes/meal-plans/plan-2/nutrition-meal-summary.html')])assert.doesNotMatch(text,/tilapia|罗非鱼/i);
  assert.match(shopping,/4盒（8块）\/ 周/);
- assert.match(cooking,/三文鱼4块（约640 g）/);
+ assert.match(cooking,/大西洋三文鱼4块（约570 g）/);
+ const pack=require('../_data/shopping_prices.json').items.find(item=>item.item==='三文鱼');
+ const fish=require('../_data/meal_plan_content/plan-2/vitamin_d_omega_basis.json').components.salmon;
+ assert.equal(fish.referenceUnits*100*pack.pieces_per_package,pack.package_grams);
+ for(const [page,count] of [[read('shopping.md'),1],[shopping,4]]){
+  const row=page.match(/<tr[^>]*data-price-id="3"[^>]*>[\s\S]*?<\/tr>/)[0];
+  assert.ok(row.includes(pack.product_url) && row.includes('Atlantic Salmon'));
+  assert.equal(+row.match(/data-weekly-cost="([\d.]+)"/)[1],count*Number(pack.price_cad));
+ }
  assert.match(cooking,/放第2、4、5、7盘，各1块/);
  assert.ok(definition.nodes.some(n=>n.id==='haddock'));
  assert.equal(+data.meals.bread.kcal,776);
  assert.equal(+data.meals.rice.kcal,748);
- assert.equal(+data.meals.potato.kcal,715);
+ assert.equal(+data.meals.potato.kcal,755);
  assert.equal((schedule.match(/鸡腿1块|鸡大腿肉1块/g)||[]).length,8);
  assert.deepEqual(definition.nodes.find(n=>n.id==='sandwich').before,['prep-bread','haddock','peel-eggs']);
- assert.equal(+data.meals.pasta.kcal,756);
- assert.equal(+data.meals.pasta.protein,66.8);
+ assert.equal(+data.meals.pasta.kcal,796);
+ assert.equal(+data.meals.pasta.protein,61.9);
 });
 
 test('Plan 2 meals begin at Sunday lunch and Wednesday dinner, matching prep cards', () => {

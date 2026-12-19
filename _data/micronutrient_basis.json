@@ -42,7 +42,8 @@
       "description": "Manufacturer per125 mL: calcium20 mg, iron0.5 mg, potassium350 mg."
     },
     "breadedHaddockLabel": "https://www.highliner.com/products/signature-cuts/signature-cuts-crispy-breaded-haddock-fillets",
-    "tilapiaUSDA": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg15.pdf"
+    "tilapiaUSDA": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg15.pdf",
+    "atlanticUSDA": "https://fdc.nal.usda.gov/food-details/175167/nutrients"
   },
   "notes": [
     "Micronutrient planning estimates for the current plan, not a measurement or product-label audit. Units match nutrition_basis.json; breakfast inputs are per 100 g. Numeric coverage is explicit; a missing field causes recalculation to fail.",
@@ -354,18 +355,18 @@
     },
     "salmon": {
       "values": {
-        "calcium": 12.0,
+        "calcium": 9,
         "iron": 0.34,
-        "potassium": 450.0,
-        "vitaminD": 11.71,
-        "vitaminB12": 2.67,
+        "potassium": 363,
+        "vitaminD": 11,
+        "vitaminB12": 3.23,
         "iodine": 9.705882
       },
       "sources": [
-        "cnf2026",
+        "atlanticUSDA",
         "iodineUSDA"
       ],
-      "basis": "CNF 3184: Fish, salmon, coho, farmed, raw; 100 g per recipe unit. Generic composition proxy, not the selected product label. Iodine from USDA generic-food proxy; see iodine assumptions."
+      "basis": "USDA SR Legacy 15236, farmed Atlantic salmon, raw, 100 g. Generic salmon iodine proxy retained."
     },
     "noodle": {
       "values": {

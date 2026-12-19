@@ -12,7 +12,7 @@ nutrition: true
 
 <figure class="nutrition-overview" aria-label="每日能量与每周赤字或盈余">
   <div class="nutrition-overview-main">
-    <div class="nutrition-ring" style="--intake-share:80.6%" aria-label="每日摄入与消耗">
+    <div class="nutrition-ring" style="--intake-share:82.6%" aria-label="每日摄入与消耗">
       <div class="nutrition-ring-center">
         <span data-energy-label="dailyDeficit">日均赤字或盈余</span>
         <strong data-energy="dailyDeficit">— <small>kcal／天</small></strong>
@@ -20,7 +20,7 @@ nutrition: true
     </div>
     <div class="nutrition-overview-key">
       <p class="nutrition-overview-eyebrow">能量概览 · 不含放纵餐</p>
-      <div class="nutrition-key-row nutrition-key-intake"><span>日均摄入</span><strong>1,824 <small>kcal／天</small></strong></div>
+      <div class="nutrition-key-row nutrition-key-intake"><span>日均摄入</span><strong>1,869 <small>kcal／天</small></strong></div>
       <div class="nutrition-key-row nutrition-key-burn"><span>日均消耗</span><strong data-energy="dailyBurn">— <small>kcal／天</small></strong></div>
       <div class="nutrition-key-row nutrition-key-deficit"><span data-energy-label="dailyDeficit">日均赤字或盈余</span><strong data-energy="dailyDeficit">— <small>kcal／天</small></strong></div>
       <div class="nutrition-key-row"><span data-energy-label="weeklyDeficit">每周赤字或盈余</span><strong data-energy="weeklyDeficit">— <small>kcal</small></strong></div>
@@ -107,22 +107,22 @@ nutrition: true
 <tbody>
 <tr data-nutrient="energy">
 <td>热量</td>
-<td style="text-align: right;">1,824 kcal</td>
+<td style="text-align: right;">1,869 kcal</td>
 <td>—</td>
 </tr>
 <tr data-macro="protein" data-nutrient="protein">
 <td>蛋白质</td>
-<td style="text-align: right;">137.1 g</td>
+<td style="text-align: right;">131.5 g</td>
 <td>—</td>
 </tr>
 <tr data-macro="fat" data-nutrient="fat">
 <td>总脂肪</td>
-<td style="text-align: right;">65.3 g</td>
+<td style="text-align: right;">73.2 g</td>
 <td>—</td>
 </tr>
 <tr data-nutrient="saturatedFat">
 <td>饱和脂肪</td>
-<td style="text-align: right;">17.8 g</td>
+<td style="text-align: right;">19.4 g</td>
 <td>—</td>
 </tr>
 <tr data-macro="carbs" data-nutrient="carbs">
@@ -147,52 +147,52 @@ nutrition: true
 </tr>
 <tr data-nutrient="cholesterol">
 <td>膳食胆固醇</td>
-<td style="text-align: right;">665 mg</td>
+<td style="text-align: right;">662 mg</td>
 <td>—</td>
 </tr>
 <tr data-nutrient="sodium">
 <td>钠</td>
-<td style="text-align: right;">2,376 mg</td>
+<td style="text-align: right;">2,386 mg</td>
 <td>—</td>
 </tr>
 <tr data-nutrient="calcium">
 <td>钙</td>
-<td style="text-align: right;">831 mg</td>
+<td style="text-align: right;">824 mg</td>
 <td>—</td>
 </tr>
 <tr data-nutrient="iron">
 <td>铁</td>
-<td style="text-align: right;">17.9 mg</td>
+<td style="text-align: right;">17.7 mg</td>
 <td>—</td>
 </tr>
 <tr data-nutrient="potassium">
 <td>钾</td>
-<td style="text-align: right;">4,227 mg</td>
+<td style="text-align: right;">3,995 mg</td>
 <td>—</td>
 </tr>
 <tr data-nutrient="vitaminD" data-estimate-note-zh="仅计算当前食物，不含鱼油或维生素D补剂；按参考成分估算，鱼种与烹调会影响实际值。" data-estimate-note-en="Current food only, excluding fish oil and vitamin D supplements; reference estimates vary with fish and cooking.">
 <td>维生素D</td>
-<td style="text-align: right;">26.4 µg</td>
+<td style="text-align: right;">22.9 µg</td>
 <td>—</td>
 </tr>
 <tr data-nutrient="vitaminB12">
 <td>维生素B12</td>
-<td style="text-align: right;">6.5 µg</td>
+<td style="text-align: right;">6.9 µg</td>
 <td>—</td>
 </tr>
 <tr data-nutrient="iodine">
 <td>碘</td>
-<td style="text-align: right;">157–172 µg</td>
+<td style="text-align: right;">155–170 µg</td>
 <td>—</td>
 </tr>
 <tr data-nutrient="ala" data-estimate-note-zh="按当前食材用量和参考成分估算；品牌油脂配方、鱼种及烹调会影响实际值。" data-estimate-note-en="Estimated from current portions and reference composition; brand oil blends, fish and cooking affect the actual amount.">
 <td>Omega-3：ALA</td>
-<td style="text-align: right;">≈1.57 g</td>
+<td style="text-align: right;">≈1.68 g</td>
 <td>—</td>
 </tr>
 <tr data-nutrient="epaDha" data-estimate-note-zh="仅计算当前食物，不含鱼油或维生素D补剂；按参考成分估算，鱼种与烹调会影响实际值。" data-estimate-note-en="Current food only, excluding fish oil and vitamin D supplements; reference estimates vary with fish and cooking.">
 <td>Omega-3：EPA，DHA（合计）</td>
-<td style="text-align: right;">2.5 g</td>
+<td style="text-align: right;">3.5 g</td>
 <td>—</td>
 </tr>
 </tbody>

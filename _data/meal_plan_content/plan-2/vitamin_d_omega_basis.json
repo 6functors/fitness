@@ -51,10 +51,10 @@
       "referenceUnits": 1.135
     },
     "salmon": {
-      "vitaminD": 18.736,
-      "epaDha": 1.9296,
+      "vitaminD": 15.675,
+      "epaDha": 2.80155,
       "referenceFood": "salmon",
-      "referenceUnits": 1.6
+      "referenceUnits": 1.425
     },
     "egg": {
       "vitaminD": 0.769,

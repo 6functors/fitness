@@ -189,12 +189,12 @@ cooking: true
 <ol>
 <li class="cooking-task-source">
 <ol lang="zh-CN" class="cooking-source-zh">
-<li>取🐟 三文鱼1块158 g，擦干。</li>
+<li>取🐟 大西洋三文鱼1块（约143 g），擦干。</li>
 <li>拌入🫒 橄榄油¼茶匙、🧂 黑胡椒⅛茶匙和🌶️ 红椒粉¼茶匙。</li>
 <li>前半周备料时，将后半周的生三文鱼分装冷冻。</li>
 </ol>
 <ol lang="en" class="cooking-source-en" hidden>
-<li>Pat dry one 158 g 🐟 salmon fillet.</li>
+<li>Pat dry one 🐟 Atlantic salmon fillet (about 143 g).</li>
 <li>Coat with ¼ tsp 🫒 olive oil, ⅛ tsp 🧂 black pepper and ¼ tsp 🌶️ paprika.</li>
 <li>Freeze the remaining raw salmon for the second half of the week during the first cooking session.</li>
 </ol>
@@ -224,11 +224,11 @@ cooking: true
 <li class="cooking-task-source"><p data-en="Confirm the air fryer has reached 400°F before loading all three fish.">确认空气炸锅达到400°F，准备同时放入三种鱼。</p></li>
 <li class="cooking-task-source">
 <ol lang="zh-CN" class="cooking-source-zh">
-<li>将备好的🐟 三文鱼158 g、罗非鱼1块和冷冻裹粉黑线鳕1块一起放入预热至400°F的空气炸锅，单层摆放、留出空隙、不叠放。裹粉鱼不解冻、不另加油；剩余鱼柳继续冷冻。</li>
+<li>将备好的🐟 三文鱼1块（约143 g）、罗非鱼1块和冷冻裹粉黑线鳕1块一起放入预热至400°F的空气炸锅，单层摆放、留出空隙、不叠放。裹粉鱼不解冻、不另加油；剩余鱼柳继续冷冻。</li>
 <li>先设8分钟，启动后勾选；等待期间可做其他任务。炸篮装不下时分批，不要挤放。</li>
 </ol>
 <ol lang="en" class="cooking-source-en" hidden>
-<li>Load the prepared 🐟 salmon (158 g), 1 tilapia fillet and 1 frozen breaded haddock fillet together at 400°F in a single layer with gaps, without overlapping. Do not thaw or add oil to the breaded fish; keep the remaining fillets frozen.</li>
+<li>Load the prepared 🐟 salmon (about 143 g), 1 tilapia fillet and 1 frozen breaded haddock fillet together at 400°F in a single layer with gaps, without overlapping. Do not thaw or add oil to the breaded fish; keep the remaining fillets frozen.</li>
 <li>Set 8 minutes and check this step after starting; work on other tasks meanwhile. If the basket is too small, cook in batches rather than crowding.</li>
 </ol>
 </li>

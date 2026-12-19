@@ -237,7 +237,6 @@
     '1 kg / 盘': '1 kg / tray', '1盘 / 周': '1 tray / week',
     '454 g / 包': '454 g / pack',
     '600 g / 盒，含骨及酱汁；营养暂估397 g可食部分 / 盒': '600 g pack including bones and sauce; nutrition estimated using 397 g edible portion per pack',
-    '每盒2块，按320 g / 盒计算': 'Two portions per pack; calculated at 320 g per pack',
     '454 g / 盒（2袋×227 g）': '454 g pack (two 227 g bags)',
     '610 g / 袋，10片（61 g / 片）': '610 g bag, ten tortillas (61 g each)',
     '无味，300 g / 罐': 'Unflavoured, 300 g tub',

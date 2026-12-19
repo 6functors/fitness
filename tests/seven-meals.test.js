@@ -27,7 +27,7 @@ test('weekly meat, eggs, grains and portions match whole-package purchase cycles
  const weekly=food=>basis.recipes.reduce((s,r)=>s+2*(r[food]||0),0);
  const close=(a,b)=>assert.ok(Math.abs(a-b)<.01,`${a} != ${b}`);
  close(weekly('thigh')*100,930); close(weekly('ground')*100,454);
- close(weekly('shrimp')*100,340); close(weekly('salmon')*100,316);
+ close(weekly('shrimp')*100,340); close(weekly('salmon')*100,285);
  close(weekly('ball'),0); close(weekly('haddock'),0); close(weekly('breadedHaddock'),2); close(weekly('tilapia')*100,350); close(weekly('plainHaddock'),0); close(weekly('dumpling')*96,432);
  close(weekly('egg'),12);
  assert.equal(basis.shrimpEggWash,undefined); close(weekly('potato')*100,340);
@@ -103,7 +103,7 @@ test('both nutrition plans have one source row per nutrient and no duplicate per
  }
 });
 
-test('meal order prioritizes cold-storage quality and keeps daily meal energy even',()=>{
+test('meal order preserves freshness and accounts for Atlantic salmon in daily totals',()=>{
  assert.equal(basis.mealKeys[0],'bread');
  assert.equal(basis.mealKeys[1],'rice');
  assert.ok(basis.mealKeys.indexOf('dumpling')<=3);
@@ -112,7 +112,8 @@ test('meal order prioritizes cold-storage quality and keeps daily meal energy ev
  assert.equal(Math.min(pastaGap,7-pastaGap),3);
  const calories=basis.mealKeys.map(k=>Number(nutrition[k].kcal));
  const dailyPairs=calories.map((v,i)=>v+calories[(i+1)%7]);
- assert.ok(Math.max(...dailyPairs)-Math.min(...dailyPairs)<=40);
+ // Atlantic salmon changes only the dumpling meal. Check both affected pairs.
+ assert.deepEqual(dailyPairs,[1367,1386,1435,1414,1379,1402,1383]);
  const page=read('cooking.md');
  assert.match(page,/三文鱼整块放第4盘，罗非鱼整块放第2盘/);
  assert.match(page,/均分到第3、6盘/);

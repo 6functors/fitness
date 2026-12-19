@@ -23,8 +23,8 @@ test('food-only vitamin D and EPA/DHA match ingredient sums and weekly display',
    daily[field]+=total*recipes.weeklyCounts[key]/7;
   }
  }
- assert.ok(daily.vitaminD>25&&daily.vitaminD<28);
- assert.ok(daily.epaDha>2.2&&daily.epaDha<2.6);
+ assert.ok(Math.abs(daily.vitaminD-22.8801)<.001);
+ assert.ok(Math.abs(daily.epaDha-3.4522)<.001);
  const page=fs.readFileSync('plans/plan-2/stats.md','utf8');
  for(const field of Object.keys(daily))assert.ok(page.includes(daily[field].toFixed(1)+(field==='vitaminD'?' µg':' g')));
 });

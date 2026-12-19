@@ -79,12 +79,12 @@
       "fatGPer100g": 8.1,
       "proteinGPer100g": 17.44
     },
-    "15238": {
-      "name": "Fish, salmon, coho, farmed, raw",
-      "nutrientCode": "619",
-      "alaProxyGPer100g": 0.075,
-      "fatGPer100g": 7.67,
-      "proteinGPer100g": 21.27
+    "15236": {
+      "name": "Fish, salmon, Atlantic, farmed, raw",
+      "nutrientCode": "851",
+      "alaProxyGPer100g": 0.148,
+      "fatGPer100g": 13.42,
+      "proteinGPer100g": 20.42
     },
     "01129": {
       "name": "Egg, whole, cooked, hard-boiled",
@@ -295,13 +295,13 @@
       }
     },
     "salmon": {
-      "zh": "三文鱼160 g",
-      "en": "Salmon160 g",
-      "alaGPerUnit": 0.12,
-      "basis": "Farmed coho raw, matching existing macro/protein/fat proxy.",
+      "zh": "大西洋三文鱼142.5 g",
+      "en": "Atlantic salmon 142.5 g",
+      "alaGPerUnit": 0.2109,
+      "basis": "USDA farmed Atlantic salmon, raw. 0.148 g ALA per 100 g.",
       "source": {
-        "srNdb": "15238",
-        "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Leg_ASC.zip"
+        "srNdb": "15236",
+        "url": "https://fdc.nal.usda.gov/food-details/175167/nutrients"
       }
     },
     "egg": {

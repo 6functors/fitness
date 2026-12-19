@@ -277,16 +277,16 @@
       0
     ],
     "salmon": [
-      160,
-      21.27,
+      208,
+      20.42,
       0,
-      7.67,
-      1.816,
+      13.42,
+      3.05,
       0,
       0,
-      47,
-      51,
-      1.206
+      59,
+      55,
+      1.966
     ],
     "noodle": [
       364,
@@ -485,7 +485,7 @@
     },
     {
       "dumpling": 2.25,
-      "salmon": 1.58,
+      "salmon": 1.425,
       "spinach": 1.37,
       "oil": 0.625,
       "egg": 0,
@@ -567,7 +567,8 @@
     "2026-11-16: reduce dry rice from 75 g to 70 g per fish-and-shrimp rice meal, 140 g weekly. Use approximately 90 mL water, retaining the existing equal-volume rice-to-water method. All other ingredients unchanged.",
     "2026-11-16: increase sandwich Light mayonnaise from 2 to 3 tsp (15 mL), and wrap Chipotle mayonnaise from 1 to 2 tsp (10 mL), bringing both meals to approximately 680 kcal. Weekly usage: Light 30 mL; Chipotle 20 mL. Keep dry rice at 70 g per rice meal and all other ingredients unchanged.",
     "2026-11-16: Add 1/16 tsp iodized table salt to the cooked spinach per half-week batch, after cooking, then split equally between meals 4 and 7 (1/32 tsp each). Two batches use 1/8 tsp per week. Existing salt references: 2360 mg sodium and 458.7 mcg iodine per teaspoon (6 g assumption); daily additions are approximately 42 mg sodium and 8.2 mcg iodine. No extra salt on the raw sandwich spinach.",
-    "2026-11-16: Increase iodized salt to 1/8 tsp per cooked spinach batch, split equally between meals 4 and 7 (1/16 tsp per meal). Weekly total 1/4 tsp; approximately 84 mg sodium and 16.4 mcg iodine per day from added salt. Other ingredients unchanged."
+    "2026-11-16: Increase iodized salt to 1/8 tsp per cooked spinach batch, split equally between meals 4 and 7 (1/16 tsp per meal). Weekly total 1/4 tsp; approximately 84 mg sodium and 16.4 mcg iodine per day from added salt. Other ingredients unchanged.",
+    "2026-12-19: Atlantic salmon, Walmart 260–310 g per two-piece tray. Model one portion at 142.5 g raw. USDA SR Legacy 15236, farmed Atlantic, EPA + DHA = 0.862 + 1.104 g/100 g."
   ],
   "sources": {
     "shrimp": "https://www.walmart.ca/en/ip/Great-Value-Wild-Argentinian-Large-Raw-Shrimp/6000202999819",
@@ -588,7 +589,8 @@
     "plainHaddockUSDA": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg15.pdf",
     "sesame": "https://www.walmart.ca/en/ip/Roasted-Sesame-Seed/6000196393577",
     "sesameLabel": "https://i5.walmartimages.com/asr/0b2c094b-4e32-4c6d-b6f0-b821376953e4.f96a952ecdf1c02a9b126dc0a6e0ab02.jpeg",
-    "breadedHaddock": "https://www.highliner.com/products/signature-cuts/signature-cuts-crispy-breaded-haddock-fillets"
+    "breadedHaddock": "https://www.highliner.com/products/signature-cuts/signature-cuts-crispy-breaded-haddock-fillets",
+    "salmon": "https://fdc.nal.usda.gov/food-details/175167/nutrients"
   },
   "breakfastBase": {
     "fruit_breakfast": {

@@ -1,8 +1,8 @@
 {
   "checked_on": "2026-10-31",
   "currency": "CAD",
-  "scope": "Walmart Canada public prices and user-provided Metro fruit price; individual checked_on retained. Chicken thigh and salmon prices supplied by user. Weekly subtotal averages routine purchase cycles. Bread assumes three slices total 105 g; weighed produce billed by actual weight. Excludes as-needed seasonings, tax and delivery. Not a London store live stock guarantee.",
-  "weekly_total_cad": "157.31",
+  "scope": "Walmart Canada public prices and user-provided Metro fruit price; individual checked_on retained. Chicken thigh price supplied by user. Weekly subtotal averages routine purchase cycles. Bread assumes three slices total 105 g; weighed produce billed by actual weight. Excludes as-needed seasonings, tax and delivery. Not a London store live stock guarantee.",
+  "weekly_total_cad": "158.56",
   "items": [
     {
       "item": "去骨去皮鸡大腿肉",
@@ -27,19 +27,19 @@
     },
     {
       "item": "三文鱼",
-      "price_cad": "10.47",
-      "basis": "package",
-      "source_url": "https://www.walmart.ca/en/ip/Your-Fresh-Market-Coho-Salmon-Portions/6000208252814",
-      "source_type": "user_provided",
+      "price_cad": "11.72",
+      "basis": "average package",
+      "source_url": "https://www.walmart.ca/en/ip/your-fresh-market-atlantic-salmon-portion/6000203959332",
+      "source_type": "walmart_public",
       "weekly_quantity": "1",
-      "weekly_cost_cad": "10.47",
-      "product_url": "https://www.walmart.ca/en/ip/Your-Fresh-Market-Coho-Salmon-Portions/6000208252814",
+      "weekly_cost_cad": "11.72",
+      "product_url": "https://www.walmart.ca/en/ip/your-fresh-market-atlantic-salmon-portion/6000203959332",
       "purchase_frequency_zh": "1盒 / 周",
       "purchase_frequency_en": "1 Pack / Week",
-      "checked_on": "2026-11-08",
-      "package_grams": 316,
+      "checked_on": "2026-12-19",
+      "package_grams": 285,
       "pieces_per_package": 2,
-      "weight_source": "user_provided"
+      "weight_source": "Midpoint of Walmart Canada Atlantic salmon 2-piece tray, 260–310 g"
     },
     {
       "item": "特瘦鸡肉末",

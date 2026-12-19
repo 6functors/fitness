@@ -30,11 +30,11 @@ visual: true
 <td style="text-align: right;">1盒 / 周</td>
 <td style="text-align: right;"><a href="https://www.walmart.ca/en/ip/swiss-chalet-smoky-bbq-pork-back-ribs-600g/6000197977827">$12.97</a></td>
 </tr>
-<tr data-weekly-cost="10.47" data-price-id="3" data-purchase-group="weekly">
-<td>三文鱼</td>
-<td><a href="https://www.walmart.ca/en/ip/Your-Fresh-Market-Coho-Salmon-Portions/6000208252814">Your Fresh Market Coho Salmon Portions</a><br><span data-en="2 Fillets per Pack · 316 g">每盒2块，共316 g</span></td>
+<tr data-weekly-cost="11.72" data-price-id="3" data-purchase-group="weekly">
+<td data-en="Atlantic Salmon">大西洋三文鱼</td>
+<td><a href="https://www.walmart.ca/en/ip/your-fresh-market-atlantic-salmon-portion/6000203959332">Your Fresh Market Atlantic Salmon Portion</a><br><span data-en="2 Fillets · 260–310 g per Tray (Budgeted at 285 g)">每盒2块，260–310 g（按285 g计）</span></td>
 <td data-en="1 Pack / Week">1盒 / 周</td>
-<td style="text-align: right;"><a href="https://www.walmart.ca/en/ip/Your-Fresh-Market-Coho-Salmon-Portions/6000208252814">$10.47</a></td>
+<td style="text-align: right;"><a href="https://www.walmart.ca/en/ip/your-fresh-market-atlantic-salmon-portion/6000203959332">$11.72</a></td>
 </tr>
 
 <tr data-weekly-cost="7.98" data-price-id="4" data-purchase-group="weekly">
@@ -217,7 +217,7 @@ visual: true
 <td>每周合计</td>
 <td>—</td>
 <td style="text-align: right;">—</td>
-<td style="text-align: right;">$157.31</td>
+<td style="text-align: right;">$158.56</td>
 </tr>
 </tbody>
 </table>

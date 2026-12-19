@@ -110,8 +110,8 @@ meal_activities_script: /assets/meal-plans/plan-2/meal-activities.js
 <h2 id="air-fryer" data-en="Air Fryer">空气炸锅</h2>
 <ol>
 <li class="cooking-task-source">
-<ol class="cooking-source-zh" lang="zh"><li>🐟 三文鱼4块（约640 g）擦干。</li><li>拌🫒 油½茶匙、🧂 盐⅛茶匙、黑胡椒½茶匙、🌶️ 红椒粉1茶匙。</li><li>前半周备料时，后半周三文鱼冷冻。</li></ol>
-<ol class="cooking-source-en" lang="en" hidden><li>Pat dry 4 🐟 salmon portions (about 640 g).</li><li>Season with ½ tsp 🫒 oil, ⅛ tsp 🧂 salt, ½ tsp black pepper and 1 tsp 🌶️ paprika.</li><li>Freeze the second-half salmon during the first cooking session.</li></ol>
+<ol class="cooking-source-zh" lang="zh"><li>🐟 大西洋三文鱼4块（约570 g）擦干。</li><li>拌🫒 油½茶匙、🧂 盐⅛茶匙、黑胡椒½茶匙、🌶️ 红椒粉1茶匙。</li><li>前半周备料时，后半周三文鱼冷冻。</li></ol>
+<ol class="cooking-source-en" lang="en" hidden><li>Pat dry 4 🐟 Atlantic salmon portions (about 570 g).</li><li>Season with ½ tsp 🫒 oil, ⅛ tsp 🧂 salt, ½ tsp black pepper and 1 tsp 🌶️ paprika.</li><li>Freeze the second-half salmon during the first cooking session.</li></ol>
 </li>
 <li class="cooking-task-source">
 <ol class="cooking-source-zh" lang="zh"><li>空气炸锅设为400°F，启动预热。</li></ol>
