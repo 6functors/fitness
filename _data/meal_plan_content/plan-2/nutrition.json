@@ -202,25 +202,35 @@
       "foodItems": [
         {
           "emoji": "🥝",
-          "zh": "猕猴桃2个",
-          "en": "2 kiwis"
+          "zh": "猕猴桃 1个",
+          "en": "1 kiwi"
+        },
+        {
+          "emoji": "🫐",
+          "zh": "蓝莓 78 g",
+          "en": "78 g blueberries"
+        },
+        {
+          "emoji": "🍑",
+          "zh": "Del Monte 水浸黄桃片 ¼罐",
+          "en": "¼ can Del Monte Sliced Peaches in Water"
         }
       ],
-      "foodZh": "猕猴桃2个",
-      "foodEn": "2 kiwis",
-      "kcal": "103",
-      "protein": "1.7",
-      "carbs": "25.8",
-      "fat": "0.5",
-      "saturatedFat": "0.1",
-      "fibre": "2.3",
-      "sugar": "20.1",
-      "sodium": "5",
+      "foodZh": "猕猴桃 1个，蓝莓 78 g，Del Monte 水浸黄桃片 ¼罐",
+      "foodEn": "1 kiwi, 78 g blueberries, ¼ can Del Monte Sliced Peaches in Water",
+      "kcal": "121",
+      "protein": "2.1",
+      "carbs": "29.7",
+      "fat": "0.7",
+      "saturatedFat": "0.0",
+      "fibre": "5.5",
+      "sugar": "19.9",
+      "sodium": "6",
       "cholesterol": "0",
-      "calcium": "28",
-      "iron": "0.3",
-      "potassium": "514",
-      "ala": "0.0702",
+      "calcium": "31",
+      "iron": "0.8",
+      "potassium": "413",
+      "ala": "0.0782",
       "vitaminD": "0.0000",
       "epaDha": "0.0000"
     }

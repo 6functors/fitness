@@ -149,6 +149,16 @@
       "epaDha": 0,
       "referenceFood": "oil",
       "referenceUnits": 1
+    },
+    "blueberries": {
+      "vitaminD": 0,
+      "epaDha": 0,
+      "basis": "Unfortified fruit/broccoli: negligible vitamin D and marine EPA/DHA; not an ALA estimate."
+    },
+    "peaches": {
+      "vitaminD": 0,
+      "epaDha": 0,
+      "basis": "Unfortified fruit/broccoli: negligible vitamin D and marine EPA/DHA; not an ALA estimate."
     }
   },
   "uncertainty": "Generic raw-weight compositions, not measured individual products or cooking retention. In particular salmon vitamin D varies; bread trace D is a generic proxy. Capsule excipients are unquantified, not asserted analytically zero."

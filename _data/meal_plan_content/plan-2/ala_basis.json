@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05",
+  "checked": "2026-12-19",
   "plan": "plan-2",
   "units": "g ALA",
   "method": "Ingredient-level planning estimate; use explicit ALA851 when available, otherwise18:3 undifferentiated619 as a named proxy, not analytical equivalence. Branded foods use stated fat-normalized or composition proxies. No confidence interval asserted.",
@@ -204,6 +204,21 @@
       "alaProxyGPer100g": 0.24,
       "fatGPer100g": 21.81,
       "proteinGPer100g": 19.87
+    },
+    "09148": {
+      "name": "Kiwifruit, green, raw",
+      "nutrientCode": "619",
+      "alaProxyGPer100g": 0.042
+    },
+    "09050": {
+      "name": "Blueberries, raw",
+      "nutrientCode": "619",
+      "alaProxyGPer100g": 0.058
+    },
+    "09237": {
+      "name": "Peaches, canned, water pack, solids and liquids",
+      "nutrientCode": "619",
+      "alaProxyGPer100g": 0.001
     }
   },
   "components": {
@@ -257,10 +272,10 @@
     "kiwi": {
       "zh": "猕猴桃1个",
       "en": "One kiwi",
-      "alaGPerUnit": 0.0351009,
-      "basis": "Existing SunGold81.63 g edible proxy.",
+      "alaGPerUnit": 0.03192,
+      "basis": "76 g edible green kiwi.",
       "source": {
-        "srNdb": "09520",
+        "srNdb": "09148",
         "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Leg_ASC.zip"
       }
     },
@@ -467,6 +482,26 @@
         "srNdb": "04053",
         "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Leg_ASC.zip"
       }
+    },
+    "blueberries": {
+      "zh": "蓝莓1 g",
+      "en": "Blueberries, 1 g",
+      "alaGPerUnit": 0.00058,
+      "basis": "Per gram of fresh berries.",
+      "source": {
+        "srNdb": "09050",
+        "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Leg_ASC.zip"
+      }
+    },
+    "peaches": {
+      "zh": "水浸黄桃片1罐",
+      "en": "One can of peaches in water",
+      "alaGPerUnit": 0.00398,
+      "basis": "398 mL approximated as 398 g including liquid.",
+      "source": {
+        "srNdb": "09237",
+        "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Leg_ASC.zip"
+      }
     }
   },
   "recipes": {
@@ -515,7 +550,9 @@
       "fruitTray": 1
     },
     "kiwi_snack": {
-      "kiwi": 2
+      "kiwi": 1,
+      "blueberries": 78,
+      "peaches": 0.25
     }
   },
   "weeklyCounts": {
