@@ -1,9 +1,9 @@
 # Historical meal estimates, aggregated consistently from nutrition.json.
-weekly_deficit: 2679
-weekly_deficit_display: "2,679"
+weekly_deficit: 2751
+weekly_deficit_display: "2,751"
 reference_cardio_weekly: 400
 reference_walking_weekly: 474
 weekly_burn: 15835.96000
-weekly_deficit_precise: 2678.96000
-intake_daily: 1879.57143
+weekly_deficit_precise: 2750.96000
+intake_daily: 1869.28571
 reference_strength_weekly: 450.96

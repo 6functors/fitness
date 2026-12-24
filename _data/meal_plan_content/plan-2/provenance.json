@@ -57,8 +57,7 @@
     "2026-12-11: Current Plan2 late-week fruit restored to eight kiwis weekly, two each Wednesday–Saturday at22:00. Remove mandarins and grapes from current recipes/shopping. Restore907 g SunGold box at prior user-confirmed CAD10.87. Use existing81.63 g edible/kiwi SunGold proxy, retain snack drink minerals and all other drinks. Align identical late-week breakfast with early-week breakfast estimates, removing historical negative sugar residual. Reaggregate macros/minerals, energy, ALA and shopping totals. Plan1 retained.",
     "2026-12-19: Switch all pasta and potato salmon to Walmart Atlantic, keeping one fillet per meal. Apply the raw-fish delta to the historical rounded meal estimates. Rebuild vitamin D, EPA+DHA and ALA from ingredients.",
     "2026-12-19: Buy Selection Frozen Broccoli Florets at Metro. Same 500 g bag every two weeks, 125 g per batch for spaghetti meals 2 and 5. Retain the previous plain frozen broccoli nutrient proxy until a full Selection label with serving size is available.",
-    "2026-12-19: Remove Sparkling Ice from all seven 22:00 snacks. Keep fruit portions and the two Sunday 503 mL bottles. Rotate the three flavours across weeks. Subtract 10 mg sodium and 60 mg potassium from each snack, with no calorie change.",
-    "2026-12-19: Replace the eight SunGold kiwis with four loose green kiwis, one 312 g pack of blueberries and one 398 mL can of Del Monte sliced peaches in water. Split evenly over four late-week snacks."
+    "2026-12-19: Remove Sparkling Ice from all seven 22:00 snacks. Keep fruit portions and the two Sunday 503 mL bottles. Rotate the three flavours across weeks. Subtract 10 mg sodium and 60 mg potassium from each snack, with no calorie change."
   ],
   "removedMushroomPerMeal": {
     "kcal": 14.985,
@@ -932,7 +931,8 @@
     "snackFraction": 1,
     "snackTime": "22:00",
     "days": "every day",
-    "nutritionAllocation": "Fruit is counted at 22:00, separately from the identical breakfasts. One Metro tray Sunday–Tuesday and equal portions of kiwi, blueberries and peaches Wednesday–Saturday."
+    "quantitiesUnchanged": true,
+    "nutritionAllocation": "Fruit estimated separately from breakfast; late-week snack is two kiwis. Both identical breakfasts use the same existing early-week breakfast estimate; historical residual discrepancy corrected on 2026-12-11."
   },
   "beverageShopping": {
     "checked_on": "2026-12-06",
@@ -948,64 +948,32 @@
     "bublyCasePriceCad": 6.98
   },
   "currentLateWeekFruit": {
-    "updated": "2026-12-19",
+    "updated": "2026-12-11",
     "days": "Wednesday–Saturday",
+    "kiwisPerDay": 2,
+    "kiwisPerWeek": 8,
     "time": "22:00",
-    "kiwisPerDay": 1,
-    "kiwisPerWeek": 4,
-    "kiwiEdibleGramsEach": 76,
-    "blueberriesGramsPerWeek": 312,
-    "peachesCanMl": 398,
-    "peachesCansPerWeek": 1,
-    "basis": "Per snack, green kiwi and blueberries use raw fruit estimates. Peach values approximate a quarter can including packing liquid, scaled from the 2/3 cup label (about 150–160 mL). Rounded calories per portion. No added sugar.",
-    "sources": [
-      "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/table-5-fruit-fruit-juices-nutrient-value-some-common-foods-2008.html",
-      "https://www.saveonfoods.com/sm/pickup/rsid/916/product/del-monte-sliced-peaches-in-water-id-00060000133320",
-      "https://delmontecanada.com/en/products/sliced-peaches-packed-in-water-no-sugar-added-398/"
-    ],
-    "perSnack": {
-      "kiwi": {
-        "kcal": 46,
-        "protein": 0.87,
-        "carbs": 11.14,
-        "fat": 0.4,
-        "saturatedFat": 0.022,
-        "fibre": 2.28,
-        "sugar": 6.83,
-        "sodium": 2,
-        "cholesterol": 0,
-        "calcium": 26,
-        "iron": 0.24,
-        "potassium": 237
-      },
-      "blueberries": {
-        "kcal": 45,
-        "protein": 0.58,
-        "carbs": 11.3,
-        "fat": 0.26,
-        "saturatedFat": 0.022,
-        "fibre": 1.87,
-        "sugar": 7.77,
-        "sodium": 1,
-        "cholesterol": 0,
-        "calcium": 5,
-        "iron": 0.22,
-        "potassium": 60
-      },
-      "peaches": {
-        "kcal": 30,
-        "protein": 0.66,
-        "carbs": 7.3,
-        "fat": 0,
-        "saturatedFat": 0,
-        "fibre": 1.33,
-        "sugar": 5.31,
-        "sodium": 3,
-        "cholesterol": 0,
-        "calcium": 0,
-        "iron": 0.33,
-        "potassium": 116
-      }
+    "packageGrams": 907,
+    "priceCad": 10.87,
+    "priceBasis": "Previously user-confirmed 907 g box price; eight fruit is the planning count, not a pack guarantee.",
+    "edibleGramsEach": 81.63,
+    "nutritionPer100g": {
+      "kcal": 63,
+      "protein": 1.02,
+      "carbs": 15.79,
+      "fat": 0.28,
+      "saturatedFat": 0.065,
+      "fibre": 1.4,
+      "sugar": 12.3,
+      "sodium": 3,
+      "cholesterol": 0,
+      "epaDha": 0,
+      "calcium": 17,
+      "iron": 0.21,
+      "potassium": 315,
+      "vitaminD": 0.0,
+      "vitaminB12": 0.0,
+      "iodine": 0.3
     }
   },
   "atlanticSalmon": {

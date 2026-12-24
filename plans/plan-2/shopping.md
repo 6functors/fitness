@@ -97,23 +97,11 @@ visual: true
 <td data-en="1 Tray / Week; Buy Saturday; Divide Across Sunday–Tuesday 22:00 Snacks (about 467 g Each)">每周1盒，周六购买；周日—周二22:00加餐均分，每次约467 g</td>
 <td><a href="https://www.metro.ca/en/online-grocery/aisles/fruits-vegetables/fresh-cut-fruits-vegetables/fresh-fruit-carousel/p/204900">$14.89</a></td>
 </tr>
-<tr data-price-id="kiwi-plan2" data-weekly-cost="3.88" data-purchase-group="weekly">
-<td data-en="Kiwi">猕猴桃</td>
-<td><a href="https://www.walmart.ca/en/ip/kiwi/6000196794990">Kiwi</a></td>
-<td data-en="4 per week, 1 each evening Wed–Sat">每周4个，周三至周六每晚1个</td>
-<td><a href="https://www.walmart.ca/en/ip/kiwi/6000196794990">$0.97</a></td>
-</tr>
-<tr data-price-id="blueberries-plan2" data-weekly-cost="5.98" data-purchase-group="weekly">
-<td data-en="Blueberries">蓝莓</td>
-<td><a href="https://www.walmart.ca/en/ip/blueberries/6000204089920">Blueberries · 312 g</a></td>
-<td data-en="1 pack per week, 78 g each evening Wed–Sat">每周1盒，周三至周六每晚78 g</td>
-<td><a href="https://www.walmart.ca/en/ip/blueberries/6000204089920">$5.98</a></td>
-</tr>
-<tr data-price-id="peaches-plan2" data-weekly-cost="3.47" data-purchase-group="weekly">
-<td data-en="Sliced Peaches in Water">水浸黄桃片</td>
-<td><a href="https://www.walmart.ca/en/ip/Del-Monte-In-Water-Sliced-Peaches/10292498">Del Monte In Water Sliced Peaches · 398 mL</a></td>
-<td data-en="1 can per week, ¼ can each evening Wed–Sat. Refrigerate in a sealed container after opening.">每周1罐，周三至周六每晚¼罐，开罐后密封冷藏</td>
-<td><a href="https://www.walmart.ca/en/ip/Del-Monte-In-Water-Sliced-Peaches/10292498">$3.47</a></td>
+<tr data-price-id="15" data-weekly-cost="10.87" data-purchase-group="weekly">
+<td data-en="Whole Kiwis">完整奇异果</td>
+<td><a href="https://www.walmart.ca/en/ip/Kiwi-Gold-2-lb/6000201891262">Zespri SunGold Kiwi</a><br><span data-en="907 g per Box">907 g / 盒</span></td>
+<td data-en="1 Box / Week · 8 Kiwis; 2 Each Wednesday–Saturday at 22:00">1盒 / 周 · 按8个安排；周三—周六22:00各2个</td>
+<td><a href="https://www.walmart.ca/en/ip/Kiwi-Gold-2-lb/6000201891262">$10.87</a></td>
 </tr>
 <tr data-price-id="16">
 <td>意面</td>
@@ -209,7 +197,7 @@ visual: true
 <td>每周合计</td>
 <td>—</td>
 <td style="text-align: right;">—</td>
-<td style="text-align: right;">$170.74</td>
+<td style="text-align: right;">$168.28</td>
 </tr>
 </tbody>
 </table>
