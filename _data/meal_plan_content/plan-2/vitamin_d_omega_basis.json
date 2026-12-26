@@ -21,22 +21,22 @@
     "fruitTray": {
       "vitaminD": 0,
       "epaDha": 0,
-      "basis": "Unfortified fruit/broccoli: negligible vitamin D and marine EPA/DHA; not an ALA estimate."
+      "basis": "Unfortified fruit: negligible vitamin D and marine EPA/DHA; not an ALA estimate."
     },
     "mandarin": {
       "vitaminD": 0,
       "epaDha": 0,
-      "basis": "Unfortified fruit/broccoli: negligible vitamin D and marine EPA/DHA; not an ALA estimate."
+      "basis": "Unfortified fruit: negligible vitamin D and marine EPA/DHA; not an ALA estimate."
     },
     "kiwi": {
       "vitaminD": 0,
       "epaDha": 0,
-      "basis": "Unfortified fruit/broccoli: negligible vitamin D and marine EPA/DHA; not an ALA estimate."
+      "basis": "Unfortified fruit: negligible vitamin D and marine EPA/DHA; not an ALA estimate."
     },
     "grapes": {
       "vitaminD": 0,
       "epaDha": 0,
-      "basis": "Unfortified fruit/broccoli: negligible vitamin D and marine EPA/DHA; not an ALA estimate."
+      "basis": "Unfortified fruit: negligible vitamin D and marine EPA/DHA; not an ALA estimate."
     },
     "thigh": {
       "vitaminD": 0.0,
@@ -90,11 +90,6 @@
       "epaDha": 0,
       "referenceFood": "spinach",
       "referenceUnits": 1
-    },
-    "broccoli": {
-      "vitaminD": 0,
-      "epaDha": 0,
-      "basis": "Unfortified fruit/broccoli: negligible vitamin D and marine EPA/DHA; not an ALA estimate."
     },
     "peasCarrots": {
       "vitaminD": 0.0,

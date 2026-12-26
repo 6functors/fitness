@@ -730,46 +730,6 @@
       "minutes": 4
     },
     {
-      "id": "broccoli-start",
-      "label": [
-        "开始微波西兰花",
-        "Start Microwaving Broccoli"
-      ],
-      "note": [
-        "125 g西兰花＋15 mL水，高火先2分钟",
-        "125 g broccoli + 15 mL water; high for 2 minutes initially"
-      ],
-      "group": "finish",
-      "before": [],
-      "link": "#cook-broccoli-start",
-      "minutes": 1,
-      "instant": true,
-      "holdsResource": "microwave",
-      "releasesAt": "broccoli",
-      "durationHint": 2
-    },
-    {
-      "id": "broccoli",
-      "label": [
-        "确认西兰花熟透、分盘",
-        "Check and Portion Broccoli"
-      ],
-      "note": [
-        "翻动检查，不够时每次追加30秒",
-        "Stir and check; add 30 seconds at a time if needed"
-      ],
-      "group": "finish",
-      "before": [
-        "broccoli-start"
-      ],
-      "link": "#cook-broccoli",
-      "minutes": 2,
-      "confirmation": true,
-      "waitFor": "broccoli-start",
-      "waitKind": "food",
-      "resource": "microwave"
-    },
-    {
       "id": "prep-bread",
       "label": [
         "备菠菜、铺面包、量蛋黄酱",
@@ -825,7 +785,6 @@
         "curry",
         "tomato",
         "sandwich",
-        "broccoli",
         "meatballs",
         "ground"
       ],
@@ -935,8 +894,6 @@
       [
         "meatballs-start",
         "meatballs",
-        "broccoli-start",
-        "broccoli",
         "prep-bread",
         "sandwich",
         "refrigerate",

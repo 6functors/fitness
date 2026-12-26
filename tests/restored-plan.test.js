@@ -54,10 +54,9 @@ test('restored shopping subtotal matches its own groceries, and current menu is 
  assert.ok(Math.abs(sum-total)<.01);
  assert.doesNotMatch(text,/水饺|扁米粉/);
  assert.match(text,/4盒（8块）\/ 周/);
- const {broccoliBasis:bag,broccoliAllocation:usage}=require('../_data/meal_plan_content/plan-2/provenance.json');
- assert.ok(text.includes(bag.product) && bag.product.startsWith('https://www.metro.ca/'));
- assert.equal(bag.bagGrams*bag.bagsPerFortnight,usage.gramsPerWeek*2);
- assert.deepEqual(usage.halfWeekMealNumbers,[2,5]);
+ for(const source of [text,read('_includes/meal-plans/plan-2/diet-schedule.html'),read('_includes/meal-plans/plan-2/nutrition-meal-summary.html'),read('plans/plan-2/cooking.md'),JSON.stringify(definition)]) {
+  assert.doesNotMatch(source,/broccoli|西兰花|🥦/i);
+ }
  assert.match(text,/12个 \/ 盒/);
  assert.match(text, /data-price-id="5" data-weekly-cost="3.93" data-purchase-group="weekly"/);
  const eggRow = text.match(/<tr[^>]*data-price-id="5"[\s\S]*?<\/tr>/)[0];
@@ -94,8 +93,8 @@ test('Plan 2 uses eight salmon portions, four tempura haddock fillets, and twelv
  assert.equal(+data.meals.potato.kcal,755);
  assert.equal((schedule.match(/鸡腿1块|鸡大腿肉1块/g)||[]).length,8);
  assert.deepEqual(definition.nodes.find(n=>n.id==='sandwich').before,['prep-bread','haddock','peel-eggs']);
- assert.equal(+data.meals.pasta.kcal,796);
- assert.equal(+data.meals.pasta.protein,61.9);
+ assert.equal(+data.meals.pasta.kcal,778);
+ assert.equal(+data.meals.pasta.protein,60.4);
 });
 
 test('Plan 2 meals begin at Sunday lunch and Wednesday dinner, matching prep cards', () => {
@@ -115,18 +114,19 @@ test('Plan 2 meals begin at Sunday lunch and Wednesday dinner, matching prep car
  assert.doesNotMatch(read('plans/plan-2/diet.md'),/午餐后做饭|晚餐后做饭/);
 });
 
-test('Plan 2 microwave meatballs are independent of the oven and share the microwave with broccoli', () => {
+test('Plan 2 microwave meatballs are independent of the oven and still required before refrigeration', () => {
  const nodes=definition.nodes;
  assert.ok(!nodes.some(n=>n.id==='potato-turn'));
  assert.deepEqual(nodes.find(n=>n.id==='potato').before,['potato-start']);
  assert.equal(nodes.find(n=>n.id==='meatballs-start').durationHint,1.5);
  const available=done=>derive(nodes,done).available.map(n=>n.id);
  assert.ok(available([]).includes('meatballs-start'));
- assert.ok(!available(['meatballs-start']).includes('broccoli-start'));
  assert.ok(available(['meatballs-start']).includes('meatballs'));
- assert.ok(available(['meatballs-start','meatballs']).includes('broccoli-start'));
- assert.ok(!available(['broccoli-start']).includes('meatballs-start'));
- assert.ok(available(['broccoli-start','broccoli']).includes('meatballs-start'));
+ const required=nodes.find(n=>n.id==='refrigerate').before;
+ assert.ok(required.includes('meatballs'));
+ const oldState=nodes.map(n=>n.id).filter(id=>!['meatballs','refrigerate','clean'].includes(id)).concat('broccoli-start','broccoli');
+ assert.ok(!available(oldState).includes('refrigerate'));
+ assert.ok(available([...oldState,'meatballs']).includes('refrigerate'));
  assert.match(read('plans/plan-2/cooking.md'),/Microwave for 1½ minutes/);
  assert.doesNotMatch(read('plans/plan-2/cooking.md'),/土豆翻面|牛肉丸入烤箱/);
 });

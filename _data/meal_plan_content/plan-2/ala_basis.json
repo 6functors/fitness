@@ -121,13 +121,6 @@
       "fatGPer100g": 0.39,
       "proteinGPer100g": 2.86
     },
-    "11092": {
-      "name": "Broccoli, frozen, chopped, unprepared",
-      "nutrientCode": "619",
-      "alaProxyGPer100g": 0.105,
-      "fatGPer100g": 0.29,
-      "proteinGPer100g": 2.81
-    },
     "11318": {
       "name": "Peas and carrots, canned, regular pack, solids and liquids",
       "nutrientCode": "619",
@@ -364,16 +357,6 @@
         "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Leg_ASC.zip"
       }
     },
-    "broccoli": {
-      "zh": "西兰花62.5 g",
-      "en": "Broccoli62.5 g",
-      "alaGPerUnit": 0.065625,
-      "basis": "Frozen unprepared reference.",
-      "source": {
-        "srNdb": "11092",
-        "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Leg_ASC.zip"
-      }
-    },
     "peasCarrots": {
       "zh": "豌豆胡萝卜130 g",
       "en": "Peas and carrots130 g",
@@ -489,7 +472,6 @@
     "pasta": {
       "thigh": 1,
       "salmon": 1,
-      "broccoli": 1,
       "pasta": 1,
       "sauce": 1,
       "oliveOil": 0.5
