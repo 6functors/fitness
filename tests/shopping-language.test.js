@@ -42,5 +42,5 @@ test('Plan 2 uses whole little-potato bags and two Sparkling Ice bottles for Sun
   const ice = [...schedule.matchAll(/<tr [^>]*data-drink="sparkling-ice"[^>]*>([\s\S]*?)<\/tr>/g)];
   assert.equal(ice.length, 2);
   for (const [, cells] of ice) assert.match(cells, /<td>周日<\/td>/);
-  assert.match(shopping, /data-price-id="bubly" data-weekly-cost="6.98"/);
+  assert.match(shopping, /data-price-id="bubly" data-weekly-cost="13.96"/);
 });

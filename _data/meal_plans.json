@@ -21,6 +21,13 @@
     },
     {
       "id": "plan-2",
+      "postWorkoutDrink": {
+        "days": [0, 1, 2, 4, 5, 6],
+        "name": "Bubly",
+        "cans": 2,
+        "mlPerCan": 355,
+        "kcal": 0
+      },
       "name": {
         "zh": "计划 2",
         "en": "Plan 2"

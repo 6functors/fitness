@@ -14,7 +14,17 @@
     return { active, page: route?.page, redirect: route && normalize(active.pages[route.page]) !== normalize(path) ? active.pages[route.page] : null };
   }
   const scopedKey = (key, id, defaultId) => id === 'plan-1' ? key : `${key}:meal-plan:${id}`;
-  if (typeof module !== 'undefined' && module.exports) { module.exports = { resolve, scopedKey }; return; }
+  function postWorkoutDrink(plan, day) {
+    const drink = plan.postWorkoutDrink;
+    if (!drink?.days.includes(day)) return null;
+    const { name, cans, mlPerCan, kcal } = drink;
+    return {
+      zh: `${name} ${cans}罐（每罐${mlPerCan} mL）`,
+      en: `${cans} cans of ${name} (${mlPerCan} mL each)`,
+      kcal
+    };
+  }
+  if (typeof module !== 'undefined' && module.exports) { module.exports = { resolve, scopedKey, postWorkoutDrink }; return; }
   const source = document.getElementById('meal-plan-catalog');
   if (!source) return;
   let catalog;
@@ -32,7 +42,7 @@
     return url;
   };
   try { localStorage.removeItem(storageKey); } catch (_) { /* ignore legacy view preferences */ }
-  window.fitnessMealPlan = { id: active.id, urlFor: (page) => urlFor(page).href, storageKey: (key) => scopedKey(key, active.id, catalog.default) };
+  window.fitnessMealPlan = { id: active.id, postWorkoutDrink: (day) => postWorkoutDrink(active, day), urlFor: (page) => urlFor(page).href, storageKey: (key) => scopedKey(key, active.id, catalog.default) };
   if (result.redirect) { location.replace(urlFor(result.page).href); return; }
 
   // Update navigation and overview shortcuts, while leaving training and records shared.

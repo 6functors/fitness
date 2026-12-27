@@ -16,10 +16,13 @@ function node(tag, className, textContent = '') {
  replaceChildren() {this.children = [];}, setAttribute() {}};
 }
 function text(n) {return n.textContent + n.children.map(text).join(' ');}
+const {postWorkoutDrink} = require('../assets/meal-plans');
+const catalog = require('../_data/meal_plans.json');
 const today = read('assets/today.js');
 const render = today.slice(today.indexOf('  function addMeal('), today.indexOf('  function renderTraining('));
 const {splitFoods, foodEmoji} = require('../assets/today');
 for (const plan of ['plan-1', 'plan-2']) {
+ const active = catalog.plans.find(p => p.id === plan);
  const prefix = plan === 'plan-1' ? '' : 'meal-plans/plan-2/';
  const nutrition = JSON.parse(read(plan === 'plan-1' ? '_data/meal_nutrition.json' : '_data/meal_plan_content/plan-2/nutrition.json')).meals;
  const rows = [...read(`_includes/${prefix}diet-schedule.html`).matchAll(/<tr data-nutrition-key="([^"]+)"([^>]*)>([\s\S]*?)<\/tr>/g)].map(m => {
@@ -36,10 +39,16 @@ for (const plan of ['plan-1', 'plan-2']) {
     cell: (row, index) => row.cells[index].textContent.trim(), element: node,
     translated: value => language === 'en' ? i18n.titleCase(i18n.translate(value)) : value,
     label: (zh, en) => language === 'en' ? en : zh,
-    splitFoods, foodEmoji, window: {fitnessMealActivities: {append() {}}}
+    splitFoods, foodEmoji, window: {fitnessMealActivities: {append() {}}, fitnessMealPlan: {postWorkoutDrink: d => postWorkoutDrink(active,d)}}
    });
    assert.ok(mealsRoot.children.some(n => n.dataset.meal === 'lunch'));
    assert.ok(mealsRoot.children.some(n => n.dataset.meal === 'dinner'));
+   const drinks = mealsRoot.children.filter(c => c.dataset.meal === 'post-workout');
+   assert.equal(drinks.length, plan === 'plan-2' && day !== 3 ? 1 : 0);
+   if (drinks.length) {
+    assert.match(text(drinks[0]), language === 'en' ? /2 cans of Bubly/ : /Bubly 2罐/);
+    assert.equal(mealsRoot.children[mealsRoot.children.indexOf(drinks[0])+1].dataset.meal,'dinner');
+   }
    const displayed = text(mealsRoot);
    if (language === 'en') assert.doesNotMatch(displayed, chinese, `${plan} day ${day}: ${displayed}`);
    else assert.match(displayed, /早餐/);

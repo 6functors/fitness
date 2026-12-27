@@ -3,7 +3,14 @@
   const weekdayNames = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   const torontoWeekday = (date = new Date()) => weekdayNames.indexOf(new Intl.DateTimeFormat('en-US', {timeZone: 'America/Toronto', weekday: 'short'}).format(date));
   const eventsForDay = (events, day) => events.filter(event => !Array.isArray(event.days) || event.days.includes(day));
-  if (typeof module !== 'undefined' && module.exports) module.exports = {torontoWeekday, eventsForDay};
+  function scheduleForDay(events, day, drink) {
+    const daily = eventsForDay(events, day);
+    if (!drink) return daily;
+    const workout = daily.findIndex(event => /力量|有氧|运动|workout|strength|cardio|exercise/i.test(event.title.zh + ' ' + event.title.en));
+    if (workout >= 0) daily.splice(workout + 1, 0, {time: '运动后', timeEn: 'Post-workout', title: drink});
+    return daily;
+  }
+  if (typeof module !== 'undefined' && module.exports) module.exports = {torontoWeekday, eventsForDay, scheduleForDay};
   if (typeof document === 'undefined') return;
   const root = document.getElementById('sleep-plan');
   if (!root) return;
@@ -41,7 +48,8 @@
     timeline.replaceChildren();
     heading.textContent = en ? `${dayNames[day]} Schedule` : `${dayNames[day]}安排`;
     for (const [index, button] of buttons) button.setAttribute('aria-pressed', String(index === day));
-    for (const event of eventsForDay(plan.events, day)) {
+    const drink = window.fitnessMealPlan?.postWorkoutDrink?.(day);
+    for (const event of scheduleForDay(plan.events, day, drink)) {
       const row = node('li');
       const details = node('div');
       details.append(node('strong', label(event.title)));

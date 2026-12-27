@@ -90,6 +90,10 @@
             : row.dataset.drink === 'fuze' ? label('Fuze Tea 无糖冰茶 250 mL', '250 mL Fuze Tea Zero Sugar')
         : label('Fresca 1罐（355 mL）', '1 can of Fresca (355 mL)');
       const food = [...[3, 4, 5].map((index) => (en && row.cells[index]?.dataset.en ? row.cells[index].dataset.en : translated(cell(row, index)))).filter(Boolean), drink, ...(row.dataset.extraDrinkZh ? [label(row.dataset.extraDrinkZh, row.dataset.extraDrinkEn)] : [])].flatMap(text => splitFoods(text).map(text => ({text,emoji:foodEmoji(text)})));
+      if (kind === 'dinner') {
+        const hydration = window.fitnessMealPlan?.postWorkoutDrink?.(day);
+        if (hydration) addMeal('post-workout', label('💧 运动后', '💧 Post-Workout'), label(hydration.zh, hydration.en), hydration.kcal);
+      }
       addMeal(kind, `${kind === 'lunch' ? '🍱' : '🍽️'} ${label(zh, english)}`, food, cell(row, 6));
     }
     if (drink) addMeal('beverage', snack ? (drink.time ? label('🍎 晚上加餐', '🍎 Evening Snack') : label('🌙 睡前加餐', '🌙 Bedtime Snack')) : label('🥛 餐外饮品', '🥛 Between-Meal Drinks'), drink.foodItems || (en ? drink.foodEn : drink.foodZh), drink.kcal);

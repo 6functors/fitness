@@ -66,10 +66,10 @@ visual: true
 <td style="text-align: right;" data-en="2 Bottles / Week · Rotate Flavours">每周2瓶 · 三种口味轮换</td>
 <td style="text-align: right;">$1.27</td>
 </tr>
-<tr data-price-id="bubly" data-weekly-cost="6.98" data-purchase-group="weekly" data-taxable="true">
+<tr data-price-id="bubly" data-weekly-cost="13.96" data-purchase-group="weekly" data-taxable="true">
 <td data-en="Bubly Cherry Sparkling Water">Bubly 樱桃味气泡水</td>
 <td><a href="https://www.walmart.ca/en/ip/Bubly-Cherry-Sparkling-Water-12-x355-mL-Cans/6000200112273">Bubly Cherry</a><br><span data-en="12 Cans × 355 mL / Case">12罐×355 mL / 箱</span></td>
-<td style="text-align: right;" data-en="1 Case / Week">1箱 / 周</td>
+<td style="text-align: right;" data-en="2 Cases / Week · 12 Cans with Meals, 2 After Each Workout">每周2箱 · 12罐随餐，6个运动日各加2罐</td>
 <td style="text-align: right;"><a href="https://www.walmart.ca/en/ip/Bubly-Cherry-Sparkling-Water-12-x355-mL-Cans/6000200112273">$6.98</a></td>
 </tr>
 <tr data-price-id="9" data-weekly-cost="2.98" data-purchase-group="weekly"><td>土豆</td><td><a href="https://www.walmart.ca/en/ip/The-Little-Potato-Company-Fresh-Little-Potatoes-1-5lb-Little-Yellows-Fresh-yellow-potatoes/6000201597418">The Little Potato Company Little Yellows</a><br><span data-en="680 g / Bag">680 g / 袋</span></td><td data-en="1 Bag / Week; 340 g / Batch, 170 g / Meal">每周1袋；每次做饭340 g，每餐170 g</td><td><a href="https://www.walmart.ca/en/ip/The-Little-Potato-Company-Fresh-Little-Potatoes-1-5lb-Little-Yellows-Fresh-yellow-potatoes/6000201597418">$2.98</a></td></tr>
@@ -196,7 +196,7 @@ visual: true
 <td>每周合计</td>
 <td>—</td>
 <td style="text-align: right;">—</td>
-<td style="text-align: right;">$166.28</td>
+<td style="text-align: right;">$173.26</td>
 </tr>
 </tbody>
 </table>

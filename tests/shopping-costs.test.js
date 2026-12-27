@@ -15,7 +15,7 @@ test('shopping budgets follow each plan without taxing basic food or voluntary t
     goods: 15856, tip: 1000, delivery: 500, service: 1500, tax: 598, total: 19454
   });
   assert.deepEqual(calculateShoppingCosts(rows('plans/plan-2/shopping.md'), config), {
-    goods: 16628, tip: 1000, delivery: 500, service: 1500, tax: 486, total: 20114
+    goods: 17326, tip: 1000, delivery: 500, service: 1500, tax: 577, total: 20903
   });
   const base = calculateShoppingCosts([{id:'1',weeklyCost:100}], config);
   const moreTip = calculateShoppingCosts([{id:'1',weeklyCost:100}], {...config, tip_per_order_cad:20});

@@ -11,7 +11,7 @@
     "rice",
     "potato"
   ],
-  "aggregation": "Fruit snacks contain fruit only. weeklyDrinkNutrition counts two Sunday Sparkling Ice bottles (10 mg sodium and 60 mg potassium each), twelve Fresca cans (35 mg sodium each) and twelve Bubly cans (zero labelled energy/minerals).",
+  "aggregation": "Fruit snacks contain fruit only. weeklyDrinkNutrition counts two Sunday Sparkling Ice bottles (10 mg sodium and 60 mg potassium each), twelve Fresca cans (35 mg sodium each) and 24 Bubly cans (zero labelled energy/minerals).",
   "corrections": [
     "2026-11-10: User confirmed the original pasta protein is coho salmon, not haddock. Restore four 160 g salmon portions per week and their original seasonings by reversing the isolated substitution in commit 79283e9. Preserve subsequent unrelated meal edits. Weekly salmon: eight portions, four 320 g packs. Eggs: twelve consumed; two 18-count cartons per three weeks.",
     "2026-11-19: Remove mushrooms from all Plan 2 meals and their dedicated cooking task/oil. Pasta vegetables consist only of tomato in the existing 150 mL Catelli sauce per meal; no fresh tomato added. Spinach remains two 284 g bags weekly, one bag per batch, 142 g per potato meal. From each pasta/potato estimate subtract 56.75 g raw cremini mushrooms and 1/16 tsp olive oil using current nutrition_basis/micronutrient_basis composition; seasonings were not separately quantified. Reaggregate displayed daily nutrients and energy. Historical D/B12/iodine totals adjusted by the removed trace contributions; remaining historical uncertainty retained.",
@@ -58,7 +58,8 @@
     "2026-12-19: Switch all pasta and potato salmon to Walmart Atlantic, keeping one fillet per meal. Apply the raw-fish delta to the historical rounded meal estimates. Rebuild vitamin D, EPA+DHA and ALA from ingredients.",
     "2026-12-19: Buy Selection Frozen Broccoli Florets at Metro. Same 500 g bag every two weeks, 125 g per batch for spaghetti meals 2 and 5. Retain the previous plain frozen broccoli nutrient proxy until a full Selection label with serving size is available.",
     "2026-12-19: Remove Sparkling Ice from all seven 22:00 snacks. Keep fruit portions and the two Sunday 503 mL bottles. Rotate the three flavours across weeks. Subtract 10 mg sodium and 60 mg potassium from each snack, with no calorie change.",
-    "2026-12-26: Remove 62.5 g broccoli from each of four spaghetti meals and stop purchasing the 500 g bag. Reverse the previously rounded per-meal transfer: 18 kcal, 1.5 g protein, 2.9 g carbs, 1.5 g fibre, 0.7 g sugar, 15 mg sodium, 35 mg calcium, 0.5 mg iron and 133 mg potassium. Recalculate ALA from the remaining ingredients."
+    "2026-12-26: Remove 62.5 g broccoli from each of four spaghetti meals and stop purchasing the 500 g bag. Reverse the previously rounded per-meal transfer: 18 kcal, 1.5 g protein, 2.9 g carbs, 1.5 g fibre, 0.7 g sugar, 15 mg sodium, 35 mg calcium, 0.5 mg iron and 133 mg potassium. Recalculate ALA from the remaining ingredients.",
+    "2026-12-26: Keep 12 Bubly cans with meals. Add 2 × 355 mL after training on all six exercise days, 24 cans weekly in total. Two cases at CAD 6.98 each. No change to labelled calories or minerals."
   ],
   "removedMushroomPerMeal": {
     "kcal": 14.985,
@@ -868,7 +869,7 @@
   "beverageShopping": {
     "checked_on": "2026-12-06",
     "sparklingIceBottles": 2,
-    "bublyCans": 12,
+    "bublyCans": 24,
     "frescaCans": 12,
     "sparklingIceFlavours": [
       "Orange Mango",

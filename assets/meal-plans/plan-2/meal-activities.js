@@ -45,6 +45,10 @@
       heading.append(icon, make(compact ? 'strong' : 'h4', compact ? '' : 'diet-meal-title', names[event.kind][language]));
       if (!compact) card.append(make('div', 'diet-meal-when', time));
       card.append(heading, make('p', 'meal-activity-detail', `${compact ? time + ' · ' : ''}${event.detail[language]}`));
+      if (event.kind === 'strength' || event.kind === 'cardio') {
+        const drink = window.fitnessMealPlan?.postWorkoutDrink?.(day);
+        if (drink) card.append(make('p', 'meal-activity-detail', language ? `💧 Post-workout · ${drink.en}` : `💧 运动后 · ${drink.zh}`));
+      }
       if (event.kind !== 'thawing') {
         const link = make('a', 'meal-activity-link', event.kind === 'cardio' ? ['查看有氧选项', 'View Cardio Options'][language] : event.kind === 'strength' ? ['查看力量计划', 'View Strength Plan'][language] : event.kind === 'cooking'
           ? ['开始做饭', 'Start Cooking'][language] : ['查看购物清单', 'View Shopping List'][language]);
