@@ -128,6 +128,33 @@
       "estimateSource": "Calories provided for both items. Nutrients approximated from Health Canada food composition tables for hamburger and fries.",
       "sourceUrl": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/table-11-fast-foods-nutrient-value-some-common-foods-2008.html",
       "nutritionEstimateNote": "Scale the 576 kcal hamburger with condiments by 570/576 and the 236 kcal French fries by 360/236. These are comparison foods only. Actual recipe, salt, and frying oil are unknown. Planned drink unchanged."
+    },
+    {
+      "id": "cheat-2026-12-30-xiaolongbao-pork",
+      "date": "2026-12-30",
+      "meal": "小笼包、狮子头和猪肉",
+      "mealEn": "Soup dumplings, lion’s head meatball and pork",
+      "portion": "小笼包6个、狮子头1个、猪肉1小块",
+      "portionEn": "6 dumplings, 1 meatball and 1 small piece of pork",
+      "kcal": 600,
+      "note": "额外加餐。按猪肉小笼包共170 g、狮子头100 g、熟猪肉30 g估算，实际热量随大小和肥瘦变化。",
+      "noteEn": "Extra meal. Estimated from 170 g of pork soup dumplings, a 100 g meatball and 30 g of cooked pork. Portion sizes and fat content may vary.",
+      "mode": "extra",
+      "nutritionEstimated": true,
+      "nutrition": {
+        "protein": 34.1,
+        "carbs": 38.4,
+        "fat": 34.2,
+        "saturatedFat": 11.9,
+        "sugar": 5.8,
+        "sodium": 1138
+      },
+      "estimateSource": "Assumed portions and comparable foods. Six pork soup dumplings (170 g) at 270 kcal, one braised pork meatball (100 g) at 254.7 kcal and 30 g roasted pork shoulder at 198 kcal per 75 g give 603.9 kcal, rounded to 600 kcal.",
+      "sourceUrl": "https://www.traderjoes.com/home/products/pdp/065259",
+      "dumplingNutritionUrl": "https://www.myfooddiary.com/foods/7579605/trader-joes-steamed-pork-and-ginger-soup-dumplings",
+      "meatballSourceUrl": "https://i3fresh.com/cheap_6784.html",
+      "porkSourceUrl": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/table-9-meat-poultry-nutrient-value-some-common-foods-2008.html",
+      "nutritionEstimateNote": "Summed the dumpling and meatball labels and 0.4 serving of roasted pork shoulder with lean and fat. No separate dipping sauce counted. Nutrients without sufficient data are omitted."
     }
   ],
   "currentBody": {},
